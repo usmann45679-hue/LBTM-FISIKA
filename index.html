@@ -174,16 +174,16 @@ const r=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
 // tiap soal: [rumus, penjelasan, pembuat -> [soal, jawaban, satuan, hitungan]]
 const T=(rm,k,f)=>[rm,k,f];
 const BANK=[[
-T('v = s / t','Kecepatan = jarak ÷ waktu.',()=>{const t=r(2,9),v=r(3,20);return[`Ucup berjalan ke warung sejauh ${v*t} m selama ${t} s. Berapa kecepatan Ucup?`,v,'m/s',`${v*t} / ${t}`]}),
-T('a = Δv / t','Perubahan kecepatan ÷ waktu.',()=>{const t=r(2,8),a=r(2,9);return[`Siti mengayuh sepeda. Dalam ${t} s kecepatannya bertambah ${a*t} m/s. Berapa percepatannya?`,a,'m/s²',`${a*t} / ${t}`]}),
-T('w = m × g','Berat = massa × gravitasi.',()=>{const m=r(2,30);return[`Budi menimbang karung beras bermassa ${m} kg. Jika g = 10 m/s², berapa berat karung itu?`,m*10,'N',`${m} × 10`]}),
-T('F = m × a','Gaya = massa × percepatan.',()=>{const m=r(2,20),a=r(2,9);return[`Di pasar, Rina mendorong gerobak bermassa ${m} kg hingga dipercepat ${a} m/s². Berapa gaya dorong Rina?`,m*a,'N',`${m} × ${a}`]}),
-T('p = m × v','Momentum = massa × kecepatan.',()=>{const m=r(2,20),v=r(2,15);return[`Saat bermain, Dodi menggelindingkan bola ${m} kg dengan kecepatan ${v} m/s. Berapa momentum bolanya?`,m*v,'kg·m/s',`${m} × ${v}`]}),
-T('I = F × Δt','Impuls = gaya × lama gaya.',()=>{const F=r(10,90),t=r(2,6);return[`Ayah menahan dorongan pada pintu yang macet dengan gaya ${F} N selama ${t} s. Berapa impulsnya?`,F*t,'N·s',`${F} × ${t}`]}),
-T('W = F × s','Usaha = gaya × perpindahan.',()=>{const F=r(10,80),s=r(2,12);return[`Ucup menarik peti sejauh ${s} m di gudang dengan gaya ${F} N. Berapa usaha Ucup?`,F*s,'J',`${F} × ${s}`]}),
-T('P = W / t','Daya = usaha ÷ waktu.',()=>{const P=r(5,60),t=r(5,30);return[`Lina menaiki tangga rumah dan melakukan usaha ${P*t} J dalam ${t} s. Berapa daya Lina?`,P,'W',`${P*t} / ${t}`]}),
-T('ρ = m / V','Massa jenis = massa ÷ volume.',()=>{const d=r(2,12)*100,V=r(2,8);return[`Pak Joko punya muatan pasir ${d*V} kg yang mengisi bak bervolume ${V} m³. Berapa massa jenis pasirnya?`,d,'kg/m³',`${d*V} / ${V}`]}),
-T('V = I × R','Tegangan = arus × hambatan.',()=>{const I=r(2,9),R=r(3,30);return[`Di lab, Ani memasang resistor ${R} Ω yang dialiri arus ${I} A. Berapa tegangannya?`,I*R,'V',`${I} × ${R}`]})
+T('v = s / t','Kecepatan = jarak ÷ waktu.',()=>{const t=r(2,5),v=r(2,5);return[`Ucup berjalan ke warung sejauh ${v*t} m selama ${t} s. Berapa kecepatan Ucup?`,v,'m/s',`${v*t} / ${t}`]}),
+T('a = Δv / t','Perubahan kecepatan ÷ waktu.',()=>{const t=r(2,5),a=r(2,5);return[`Siti mengayuh sepeda. Dalam ${t} s kecepatannya bertambah ${a*t} m/s. Berapa percepatannya?`,a,'m/s²',`${a*t} / ${t}`]}),
+T('w = m × g','Berat = massa × gravitasi.',()=>{const m=r(2,25);return[`Budi menimbang karung beras bermassa ${m} kg. Jika g = 10 m/s², berapa berat karung itu?`,m*10,'N',`${m} × 10`]}),
+T('F = m × a','Gaya = massa × percepatan.',()=>{const m=r(2,10),a=r(2,5);return[`Di pasar, Rina mendorong gerobak bermassa ${m} kg hingga dipercepat ${a} m/s². Berapa gaya dorong Rina?`,m*a,'N',`${m} × ${a}`]}),
+T('p = m × v','Momentum = massa × kecepatan.',()=>{const m=r(2,10),v=r(2,5);return[`Saat bermain, Dodi menggelindingkan bola ${m} kg dengan kecepatan ${v} m/s. Berapa momentum bolanya?`,m*v,'kg·m/s',`${m} × ${v}`]}),
+T('I = F × Δt','Impuls = gaya × lama gaya.',()=>{const F=r(5,25),t=r(2,5);return[`Ayah menahan dorongan pada pintu yang macet dengan gaya ${F} N selama ${t} s. Berapa impulsnya?`,F*t,'N·s',`${F} × ${t}`]}),
+T('W = F × s','Usaha = gaya × perpindahan.',()=>{const F=r(5,25),s=r(2,10);return[`Ucup menarik peti sejauh ${s} m di gudang dengan gaya ${F} N. Berapa usaha Ucup?`,F*s,'J',`${F} × ${s}`]}),
+T('P = W / t','Daya = usaha ÷ waktu.',()=>{const P=r(2,5),t=r(2,5);return[`Lina menaiki tangga rumah dan melakukan usaha ${P*t} J dalam ${t} s. Berapa daya Lina?`,P,'W',`${P*t} / ${t}`]}),
+T('ρ = m / V','Massa jenis = massa ÷ volume.',()=>{const d=r(2,5),V=r(2,5);return[`Ani menimbang batu kecil bermassa ${d*V} gram dengan volume ${V} cm³. Berapa massa jenisnya?`,d,'g/cm³',`${d*V} / ${V}`]}),
+T('V = I × R','Tegangan = arus × hambatan.',()=>{const I=r(2,5),R=r(3,25);return[`Di lab, Ani memasang resistor ${R} Ω yang dialiri arus ${I} A. Berapa tegangannya?`,I*R,'V',`${I} × ${R}`]})
 ],[
 T('s = v × t','Jarak = kecepatan × waktu.',()=>{const v=r(5,30),t=r(3,20);return[`Ucup berlari ke sekolah sejauh ${v*t} m dengan kecepatan ${v} m/s. Berapa lama perjalanannya?`,t,'s',`${v*t} / ${v}`]}),
 T('m = F / a','Turunan dari F = m × a.',()=>{const m=r(3,25),a=r(2,9);return[`Beni mendorong troli dengan gaya ${m*a} N sehingga dipercepat ${a} m/s². Berapa massa troli itu?`,m,'kg',`${m*a} / ${a}`]}),
@@ -235,7 +235,7 @@ try{D=JSON.parse(localStorage.getItem(KUNCI))||{}}catch(e){}
 const simpan=()=>{try{localStorage.setItem(KUNCI,JSON.stringify(D))}catch(e){}};
 const acak=a=>a.map(v=>[Math.random(),v]).sort((x,z)=>x[0]-z[0]).map(x=>x[1]);
 function buat(i){return[0,1].map(()=>acak(BANK[i]).map(([rm,k,f])=>{const[q,a,u,c]=f();return{rm,k,q,a,u,c,o:acak([a,a*2,a/2,a*1.5])}}))}
-function data(i){let d=D[i]||(D[i]={j:[null,null],r:[],n:1});if(!d.set||(d.v!=2&&!d.j[0]&&!d.j[1])){d.set=buat(i);d.v=2}return d}
+function data(i){let d=D[i]||(D[i]={j:[null,null],r:[],n:1});if(!d.set||(d.v!=3&&!d.j[0]&&!d.j[1])){d.set=buat(i);d.v=3}return d}
 const benar=(v,x)=>Math.abs(+v-x.a)<0.001;
 const nilai=(d,s)=>d.j[s]?d.set[s].filter((x,i)=>benar(d.j[s].a[i],x)).length*10:null;
 const lulus=i=>D[i]&&(D[i].r.length||(D[i].j[0]&&D[i].j[1]));
@@ -264,7 +264,7 @@ $('tingkat').onclick=e=>{const i=e.target.dataset.i;if(i!=null){lv=+i;step=0;mua
 $('list').onclick=e=>{if(e.target.id=='buka'){step=1;muat();$('dua').scrollIntoView()}};
 $('f').onsubmit=e=>{e.preventDefault();const d=data(lv),f=new FormData($('f')),s=d.j[0]?1:0;if(d.j[s])return;
  d.j[s]={a:d.set[s].map((x,i)=>f.get(`s${s}q${i}`)),c:d.set[s].map((x,i)=>f.get('c'+i)||'')};muat()};
-$('reset').onclick=()=>{const d=data(lv);d.r.push([nilai(d,0),nilai(d,1)]);d.set=buat(lv);d.v=2;d.j=[null,null];step=0;simpan();muat();$('s2').scrollIntoView()};
+$('reset').onclick=()=>{const d=data(lv);d.r.push([nilai(d,0),nilai(d,1)]);d.set=buat(lv);d.v=3;d.j=[null,null];step=0;simpan();muat();$('s2').scrollIntoView()};
 function tab(n){$('s2').hidden=n!=2;$('s0').hidden=n!=1;if(n==1)buka();else $('s1').hidden=$('s3').hidden=true;$('s4').hidden=n!=3;[1,2,3].forEach(i=>$('t'+i).setAttribute('aria-pressed',i==n))}
 // [nama, rumus, [label,min,max,awal] x2, hasil, gambar]
 const y=$('c3').getContext('2d');
