@@ -109,6 +109,7 @@ for(let i=0;i<42;i++){const s=document.createElement('span'),j=i%6;
 <label><span id="la"></span>: <b id="na"></b><input type="range" id="ra"></label>
 <label><span id="lb"></span>: <b id="nb"></b><input type="range" id="rb"></label>
 <p id="hs" aria-live="polite"></p>
+<button type="button" onclick="ganti()">↻ Reset percobaan</button>
 <button type="button" class="go" onclick="tab(2)">Lanjut ke soal</button>
 </section>
 
@@ -119,6 +120,7 @@ for(let i=0;i<42;i++){const s=document.createElement('span'),j=i%6;
 <label>Sudut θ: <b id="ao"></b>°<input id="a" type="range" min="5" max="85" value="30"></label>
 <button class="go" id="fire">Tembak</button>
 <p id="h1" aria-live="polite"></p>
+<button type="button" onclick="cancelAnimationFrame(anim);$('fire').disabled=false;$('v').value=30;$('a').value=30;labels();newTarget();draw([]);$('h1').textContent=''">↻ Reset percobaan</button>
 <button type="button" class="go" onclick="tab(2)">Lanjut ke soal</button>
 </section>
 
