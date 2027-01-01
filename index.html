@@ -134,6 +134,7 @@ for(let i=0;i<42;i++){const s=document.createElement('span'),j=i%6;
 <button id="reset" type="button">Reset jawaban (soal baru)</button>
 <div id="riwayat"></div>
 </section>
+<div style="text-align:center;margin:16px 0"><button type="button" id="resetsemua" style="font:inherit;font-weight:700;padding:10px 24px;border-radius:12px;border:2px solid #ff6b6b;background:#3a0d16;color:#fff" onclick="if(!this.d){this.d=1;this.textContent='Ketuk lagi untuk menghapus semua';setTimeout(()=>{this.d=0;this.textContent='↻ Reset semua'},4000);return}try{localStorage.removeItem('labfisika')}catch(e){}location.reload()">↻ Reset semua</button></div>
 </main>
 <script>
 document.getElementById('sp').src=document.querySelector('h1 img').src;
